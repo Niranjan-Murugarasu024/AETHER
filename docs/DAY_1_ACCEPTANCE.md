@@ -1,4 +1,4 @@
-﻿# AETHER — Day 1 Acceptance Record
+# AETHER — Day 1 Acceptance Record
 
 **Date:** 24 November 2026
 
@@ -108,18 +108,23 @@ Ingestion status: PASS
 | Source file upload | PASS |
 | Remote content verification | PASS |
 | Acceptance documentation | PASS |
-| Git initialization and commit | Pending |
+| Git initialization and commit | PASS |
 
-## 8. Next Implementation Stage
+## 8. Subsequent Implementation Stage
 
-Day 2 will focus on:
+Day 2 - Kafka event engineering has been completed and documented in
+`docs/DAY_2_ACCEPTANCE.md`.
+
+The completed Day 2 implementation includes:
+- Versioned event contracts and deterministic event generation.
+- Kafka production and partition-aware consumption.
+- Silo Bronze persistence and remote integrity verification.
+- Independent replay comparison and controlled consumer recovery.
+- Invalid-event quarantine and commit-after-persistence verification.
+
+The next implementation stage will focus on:
 - Establishing PySpark execution.
 - Implementing Bronze-to-Silver transformations.
 - Defining schema enforcement and data quality rules.
 - Preserving rejected and anomalous records for auditability.
 - Preparing the foundation for Delta Lake integration.
-
----
-
-**Note:** The metrics in this document represent measured Day 1
-results, not projected performance benchmarks.

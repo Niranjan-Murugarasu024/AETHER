@@ -1,73 +1,116 @@
-# AETHER — Real-Time Mobility Intelligence & Lakehouse Platform
+# AETHER - Real-Time Mobility Intelligence & Lakehouse Platform
 
-A data engineering flagship project combining historical NYC TLC trip data,
-simulated event streams, Apache Kafka, Apache Airflow, PySpark and a Delta Lake
-lakehouse in Databricks Free Edition.
+AETHER is a data engineering project combining historical NYC TLC trip data, deterministic simulated mobility events, Apache Kafka, Silo object storage, Apache Airflow, and a planned PySpark and Delta Lake analytics platform.
 
-## Day 1 local infrastructure
+## Architecture
 
-- Apache Kafka 3.9.1 in single-node KRaft mode
-- PostgreSQL 16 (`aether` application DB and `airflow` metadata DB)
-- MinIO object storage
-- Apache Airflow 2.10.5 using LocalExecutor
-- NYC TLC Yellow Taxi January 2024 Parquet data and taxi-zone reference data
+- Historical source: NYC TLC Yellow Taxi Parquet data.
+- Event streaming: Apache Kafka 3.9.1 in KRaft mode.
+- Object storage: Silo with an S3-compatible API.
+- Orchestration: Apache Airflow 2.10.5.
+- Operational metadata: PostgreSQL 16.
+- Analytics roadmap: PySpark, Delta Lake, and Databricks Free Edition.
 
-## Quick start (Windows PowerShell)
+## Day 1 - Infrastructure and historical Bronze ingestion
 
-1. Copy `.env.example` to `.env` and change all local passwords.
-2. Start Docker Desktop.
-3. Run `docker compose up -d`.
-4. Check services with `docker compose ps`.
-5. Open Airflow at http://localhost:8080.
-6. Download and validate data:
+- Started local Docker infrastructure: Kafka, PostgreSQL, Silo, and Airflow.
+- Downloaded and validated January 2024 NYC Yellow Taxi data.
+- Validated 2,964,624 trip records across 19 columns and 265 taxi zones.
+- Uploaded the Parquet and zone reference files to Silo.
+- Verified uploaded object sizes and SHA-256 checksums.
 
-```powershell
-py -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install --upgrade pip
-pip install -r requirements-day1.txt
-python scripts\download_tlc.py
-python scripts\validate_tlc.py
-```
+## Day 2 - Kafka event engineering
+
+- Defined three versioned JSON event contracts.
+- Generated 10,000 deterministic synthetic events.
+- Validated generated events against their schemas.
+- Produced events to three Kafka topics and consumed them with partition-aware consumers.
+- Persisted raw event records to Silo Bronze storage and verified remote object checksums.
+- Compared independent replay results against the baseline.
+- Tested interrupted consumption and recovery.
+- Implemented invalid-event quarantine with commit-after-persistence verification.
+
+### Day 2 validation results
+
+| Validation | Result |
+|---|---:|
+| Event contract checks | 9 passed |
+| Generated events | 10,000 |
+| Producer deliveries | 10,000 |
+| Baseline persisted records | 10,000 |
+| Replay comparison | 10,000 matching records |
+| Recovery verification | 10,000 records |
+| Recovery partition checks | 9 |
+| Quarantine unit tests | 5 passed |
+| Real Kafka and Silo quarantine integration | Passed |
+
+The producer achieved approximately 3,990.66 events/second in one local test run. This is a measured result, not a sustained throughput guarantee.
 
 ## Local service endpoints
 
-- Airflow: http://localhost:8080
-- MinIO Console: http://localhost:9001
-- MinIO API: http://localhost:9000
-- Kafka bootstrap server from Windows: `localhost:9092`
-- PostgreSQL: `localhost:5432`
+| Service | Endpoint |
+|---|---|
+| Kafka | localhost:9092 |
+| PostgreSQL | localhost:5434 |
+| Silo S3 API | http://localhost:9000 |
+| Silo Console | http://localhost:9001 |
+| Airflow | http://localhost:8080 |
 
-Credentials are in `.env`. Never commit `.env`.
+PostgreSQL uses host port 5434 to avoid conflicts with existing local PostgreSQL instances. The container listens internally on port 5432.
 
-## Data provenance and metrics
+## Python environment
 
-The download manifest records source URLs, byte sizes and SHA-256 checksums.
-The validation manifest records the Parquet row count, row groups and schema.
-A successful download is not counted as a processed-row benchmark.
+Use standard 64-bit CPython 3.13, not a free-threaded build.
 
-## Resource note
-
-This configuration is intended for a 16 GB RAM development laptop. Avoid running
-large Spark jobs while all infrastructure containers are active. Shut down
-Airflow or unused services before memory-intensive processing if necessary.
-
-## Important limitations
-
-This is a single-node development environment, not a production HA deployment.
-The January 2024 TLC file is a public historical batch source. Kafka streaming
-events will be generated separately in a later sprint day.
-Databricks Free Edition integration will be validated independently; do not
-assume direct connectivity from the local Kafka broker to Databricks.
-
-## Stop services
+Activate the project environment:
 
 ```powershell
-docker compose down
+.\.venv\Scripts\Activate.ps1
 ```
 
-To remove all local data volumes (destructive):
+Install dependencies:
 
 ```powershell
-docker compose down -v
+python -m pip install -r requirements-day2.txt
 ```
+
+Validate event contracts:
+
+```powershell
+python scripts\day2\validate_contracts.py
+```
+
+Compile the implementation and tests:
+
+```powershell
+python -m compileall -q scripts\day2 tests
+```
+
+Run quarantine unit tests:
+
+```powershell
+python -m unittest tests.test_day2_quarantine_flow -v
+```
+
+## Engineering limitations
+
+- Kafka currently runs as a single broker with replication factor 1.
+- Consumer persistence provides at-least-once semantics, not end-to-end exactly-once processing.
+- Downstream processing must account for duplicate delivery using stable event IDs or Kafka coordinates.
+- Throughput figures are local test measurements.
+- The real quarantine integration test exercises Kafka, Silo persistence, verification, and offset commits; it does not execute the production consumer main loop.
+- A real Silo outage and recovery test remains outstanding.
+- Additional semantic validation, including lifecycle transition rules and fare reconciliation, remains planned.
+
+## Next implementation stage
+
+The next stage will establish PySpark processing and implement Bronze-to-Silver transformations, data quality rules, quarantine handling, and the foundation for Delta Lake analytics.
+
+## Documentation
+
+- `docs/DAY_1_ACCEPTANCE.md`
+- `docs/DAY_2_ACCEPTANCE.md`
+
+## Security
+
+Never commit `.env` files, credentials, access keys, or other secrets. Use `.env.example` as the configuration template.

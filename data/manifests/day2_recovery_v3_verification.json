@@ -1,0 +1,962 @@
+{
+    "objects_found": 105,
+    "records_read": 10000,
+    "bytes_read": 6808928,
+    "valid_records": 10000,
+    "invalid_records": 0,
+    "unique_kafka_coordinates": 10000,
+    "unique_event_ids": 10000,
+    "duplicate_coordinates": 0,
+    "duplicate_event_ids": 0,
+    "malformed_records": 0,
+    "partition_count": 9,
+    "all_partition_offsets_contiguous": true,
+    "consumer_report_records": 10000,
+    "consumer_report_objects": 105,
+    "consumer_group": "aether-day2-recovery-test-v3",
+    "storage_prefix": "events/kafka-recovery-v3/",
+    "failures": [],
+    "objects": [
+        {
+            "object_key": "events/kafka-recovery-v3/topic=fare.payment.v1/partition=0/batch-00000000000000000000-00000000000000000099.jsonl",
+            "record_count": 100,
+            "size_bytes": 71414,
+            "sha256": "3381f9f991c6528d43676b85c96082c0b842eaadf32f3371cffc1e5589df71b3",
+            "first_offset": 0,
+            "last_offset": 99
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=fare.payment.v1/partition=0/batch-00000000000000000100-00000000000000000199.jsonl",
+            "record_count": 100,
+            "size_bytes": 71478,
+            "sha256": "e298f19d45df7e068ea01debc1c098b6b26fa41bfc29ddc9d7914aed45988b87",
+            "first_offset": 100,
+            "last_offset": 199
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=fare.payment.v1/partition=0/batch-00000000000000000200-00000000000000000299.jsonl",
+            "record_count": 100,
+            "size_bytes": 71502,
+            "sha256": "065eac7ef8f787a7276d04d8cfef27e1027a9b0e0fc275b9895a2743b933e02f",
+            "first_offset": 200,
+            "last_offset": 299
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=fare.payment.v1/partition=0/batch-00000000000000000300-00000000000000000399.jsonl",
+            "record_count": 100,
+            "size_bytes": 71501,
+            "sha256": "1bc1b373350611cec11a29b674cc0457b9411561604894b7607cef9ec54f70fc",
+            "first_offset": 300,
+            "last_offset": 399
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=fare.payment.v1/partition=0/batch-00000000000000000400-00000000000000000499.jsonl",
+            "record_count": 100,
+            "size_bytes": 71504,
+            "sha256": "8df8f63e3c67ddeadf439876a6c5b7804af0d72afadb8d7844110c6bad8dad7c",
+            "first_offset": 400,
+            "last_offset": 499
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=fare.payment.v1/partition=0/batch-00000000000000000500-00000000000000000599.jsonl",
+            "record_count": 100,
+            "size_bytes": 71493,
+            "sha256": "8df260abdf8559ec61f265166faef009eb9879732ac8c2fc4007957d14dd6757",
+            "first_offset": 500,
+            "last_offset": 599
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=fare.payment.v1/partition=0/batch-00000000000000000600-00000000000000000699.jsonl",
+            "record_count": 100,
+            "size_bytes": 71523,
+            "sha256": "a498222604b521c71b49205426d3487370f08b25763bf5f51d64941fd76ff37c",
+            "first_offset": 600,
+            "last_offset": 699
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=fare.payment.v1/partition=0/batch-00000000000000000700-00000000000000000799.jsonl",
+            "record_count": 100,
+            "size_bytes": 71494,
+            "sha256": "9b2148c34e6d36af67eb72bff879c47c2956aa87469c95e1e527ef0a32475468",
+            "first_offset": 700,
+            "last_offset": 799
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=fare.payment.v1/partition=0/batch-00000000000000000800-00000000000000000899.jsonl",
+            "record_count": 100,
+            "size_bytes": 71493,
+            "sha256": "381a7886c128257c6c1e530238824151d32ce1a6f5ca1e34824fecfa2b6d8d1c",
+            "first_offset": 800,
+            "last_offset": 899
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=fare.payment.v1/partition=0/batch-00000000000000000900-00000000000000000999.jsonl",
+            "record_count": 100,
+            "size_bytes": 71499,
+            "sha256": "167e8fe28e79e63ba3da8b9c21b80143d277e238fcaeca685c2657a0df1bd3b4",
+            "first_offset": 900,
+            "last_offset": 999
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=fare.payment.v1/partition=0/batch-00000000000000001000-00000000000000001098.jsonl",
+            "record_count": 99,
+            "size_bytes": 70869,
+            "sha256": "3402e8f0d6080fc81d9edbbf901b6766314a3eacbf88fe7b647959ac6ab15516",
+            "first_offset": 1000,
+            "last_offset": 1098
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=fare.payment.v1/partition=1/batch-00000000000000000000-00000000000000000099.jsonl",
+            "record_count": 100,
+            "size_bytes": 71388,
+            "sha256": "c95943ddd0c561631257c9c9f24d6d3bf3a0c7b68ec9a07db9dd152a5204227d",
+            "first_offset": 0,
+            "last_offset": 99
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=fare.payment.v1/partition=1/batch-00000000000000000100-00000000000000000199.jsonl",
+            "record_count": 100,
+            "size_bytes": 71518,
+            "sha256": "f9ab678e86bd4c607d845db9582fabe36ef4745c6904b29f888088fd18ce7e8a",
+            "first_offset": 100,
+            "last_offset": 199
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=fare.payment.v1/partition=1/batch-00000000000000000200-00000000000000000299.jsonl",
+            "record_count": 100,
+            "size_bytes": 71534,
+            "sha256": "cc2e74178f75df3f5e5f520bf0e408d29515283968e5f3599c57ff701dc89a21",
+            "first_offset": 200,
+            "last_offset": 299
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=fare.payment.v1/partition=1/batch-00000000000000000300-00000000000000000399.jsonl",
+            "record_count": 100,
+            "size_bytes": 71516,
+            "sha256": "5e51bdc4185fdb8d9d9f25b10f2833bc8bb868f7dde6924c17a878e590b2ae92",
+            "first_offset": 300,
+            "last_offset": 399
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=fare.payment.v1/partition=1/batch-00000000000000000400-00000000000000000499.jsonl",
+            "record_count": 100,
+            "size_bytes": 71499,
+            "sha256": "4dff68131d7618c0dd1f4a4bb1c95a2cfc902521cc564e63970cb5279057865a",
+            "first_offset": 400,
+            "last_offset": 499
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=fare.payment.v1/partition=1/batch-00000000000000000500-00000000000000000599.jsonl",
+            "record_count": 100,
+            "size_bytes": 71495,
+            "sha256": "dd701829b415ed9c18f2981b440de24b3062d458968eb6a9efdaacdcde1c00e2",
+            "first_offset": 500,
+            "last_offset": 599
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=fare.payment.v1/partition=1/batch-00000000000000000600-00000000000000000699.jsonl",
+            "record_count": 100,
+            "size_bytes": 71528,
+            "sha256": "643e818438dc694162c544a7dc39faaae62c2cba97fd3b6e9681504bb946585f",
+            "first_offset": 600,
+            "last_offset": 699
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=fare.payment.v1/partition=1/batch-00000000000000000700-00000000000000000799.jsonl",
+            "record_count": 100,
+            "size_bytes": 71489,
+            "sha256": "f08e0543ad0b18cba7e0d457933e5d33447fdd909bc9883cd047011733ef9912",
+            "first_offset": 700,
+            "last_offset": 799
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=fare.payment.v1/partition=1/batch-00000000000000000800-00000000000000000899.jsonl",
+            "record_count": 100,
+            "size_bytes": 71513,
+            "sha256": "44fa67164c68eab0ba7647c4c52c7dd5e46426c133500384c4df751c021d240c",
+            "first_offset": 800,
+            "last_offset": 899
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=fare.payment.v1/partition=1/batch-00000000000000000900-00000000000000000999.jsonl",
+            "record_count": 100,
+            "size_bytes": 71488,
+            "sha256": "ed439bd15c3c7c3d4a51588530103c8bb767c367820876f83d07871ae2ee98e5",
+            "first_offset": 900,
+            "last_offset": 999
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=fare.payment.v1/partition=1/batch-00000000000000001000-00000000000000001099.jsonl",
+            "record_count": 100,
+            "size_bytes": 71610,
+            "sha256": "b32a0d9a788b1e22b3f0bbc13e2348c9473c33b1a065f56f89e2a76ca7c721f3",
+            "first_offset": 1000,
+            "last_offset": 1099
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=fare.payment.v1/partition=1/batch-00000000000000001100-00000000000000001126.jsonl",
+            "record_count": 27,
+            "size_bytes": 19316,
+            "sha256": "e03438bfdfd22c9f52de0516989cdecd36b0575deeaaf6dd796c7a6de8d4261f",
+            "first_offset": 1100,
+            "last_offset": 1126
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=fare.payment.v1/partition=2/batch-00000000000000000000-00000000000000000099.jsonl",
+            "record_count": 100,
+            "size_bytes": 71389,
+            "sha256": "bfea7f184f4137b86584fb332c22af42dbdaa053c441fbdb2d9364c8f182a86e",
+            "first_offset": 0,
+            "last_offset": 99
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=fare.payment.v1/partition=2/batch-00000000000000000100-00000000000000000199.jsonl",
+            "record_count": 100,
+            "size_bytes": 71515,
+            "sha256": "85a453bc23541f51a46bb96905a083fddcb866d418d512fa2c2a02df1b194b64",
+            "first_offset": 100,
+            "last_offset": 199
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=fare.payment.v1/partition=2/batch-00000000000000000200-00000000000000000299.jsonl",
+            "record_count": 100,
+            "size_bytes": 71492,
+            "sha256": "04a4ac9c9edfe9a00918c530be37c346891901eba17d22ac525e4998853dd1d4",
+            "first_offset": 200,
+            "last_offset": 299
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=fare.payment.v1/partition=2/batch-00000000000000000300-00000000000000000399.jsonl",
+            "record_count": 100,
+            "size_bytes": 71516,
+            "sha256": "c611a3c6180fae5375285ef33bc96dec5a806eb9aa1225527ee571f0241a39e1",
+            "first_offset": 300,
+            "last_offset": 399
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=fare.payment.v1/partition=2/batch-00000000000000000400-00000000000000000499.jsonl",
+            "record_count": 100,
+            "size_bytes": 71473,
+            "sha256": "973c0376eb1b4981a63911601dd39889820c0b18b7e9a11cc204ed96a8845d0c",
+            "first_offset": 400,
+            "last_offset": 499
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=fare.payment.v1/partition=2/batch-00000000000000000500-00000000000000000599.jsonl",
+            "record_count": 100,
+            "size_bytes": 71514,
+            "sha256": "9da66312afda02cab38b6e24764b3f3d36cb266651049b33df7d372ca654c6be",
+            "first_offset": 500,
+            "last_offset": 599
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=fare.payment.v1/partition=2/batch-00000000000000000600-00000000000000000699.jsonl",
+            "record_count": 100,
+            "size_bytes": 71458,
+            "sha256": "3d8ab3344e3e52b851b3cf91893a4bb38646f9490b8c80b7a73932a76af0d0b4",
+            "first_offset": 600,
+            "last_offset": 699
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=fare.payment.v1/partition=2/batch-00000000000000000700-00000000000000000799.jsonl",
+            "record_count": 100,
+            "size_bytes": 71528,
+            "sha256": "114120750970aaee10d47d42285197949513da05715d50dfacc5df4e3c561012",
+            "first_offset": 700,
+            "last_offset": 799
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=fare.payment.v1/partition=2/batch-00000000000000000800-00000000000000000899.jsonl",
+            "record_count": 100,
+            "size_bytes": 71516,
+            "sha256": "636288bef99e242045b1ffec79402c23f3091e7f3f4ac0ba6c756913bd1cf5b5",
+            "first_offset": 800,
+            "last_offset": 899
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=fare.payment.v1/partition=2/batch-00000000000000000900-00000000000000000999.jsonl",
+            "record_count": 100,
+            "size_bytes": 71526,
+            "sha256": "273bbfc6fb4cc6b8e5ef1b4bf03e7f8283e106ae81037ce5fa0d82c31e000766",
+            "first_offset": 900,
+            "last_offset": 999
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=fare.payment.v1/partition=2/batch-00000000000000001000-00000000000000001099.jsonl",
+            "record_count": 100,
+            "size_bytes": 71605,
+            "sha256": "59f4f722a840687482aa02ab9d863696db769c1c9add2b363e44a12bc142233e",
+            "first_offset": 1000,
+            "last_offset": 1099
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=fare.payment.v1/partition=2/batch-00000000000000001100-00000000000000001106.jsonl",
+            "record_count": 7,
+            "size_bytes": 5021,
+            "sha256": "c86e4c36340d1858e24d6597122e785416807bc2e94a3f16438ddf4217f28f5e",
+            "first_offset": 1100,
+            "last_offset": 1106
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=trip.lifecycle.v1/partition=0/batch-00000000000000000000-00000000000000000099.jsonl",
+            "record_count": 100,
+            "size_bytes": 64296,
+            "sha256": "5f0d76bb44272294d655a55d2707bd44199f2375175ce1b7f628829f3ebee8d7",
+            "first_offset": 0,
+            "last_offset": 99
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=trip.lifecycle.v1/partition=0/batch-00000000000000000100-00000000000000000199.jsonl",
+            "record_count": 100,
+            "size_bytes": 64407,
+            "sha256": "f9d814b0ff73640bab1b1e882c1125708e400a48b4d9c2b4b4199fd5949636c4",
+            "first_offset": 100,
+            "last_offset": 199
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=trip.lifecycle.v1/partition=0/batch-00000000000000000200-00000000000000000299.jsonl",
+            "record_count": 100,
+            "size_bytes": 64400,
+            "sha256": "9f5f609fb9b7830098325d45cb07537ad95c532459636733ceb2396c8270a1d4",
+            "first_offset": 200,
+            "last_offset": 299
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=trip.lifecycle.v1/partition=0/batch-00000000000000000300-00000000000000000399.jsonl",
+            "record_count": 100,
+            "size_bytes": 64404,
+            "sha256": "ee2a8e12c872d4c3833c19236e6a8581aba727124d275fe03c8073fbab2da24b",
+            "first_offset": 300,
+            "last_offset": 399
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=trip.lifecycle.v1/partition=0/batch-00000000000000000400-00000000000000000499.jsonl",
+            "record_count": 100,
+            "size_bytes": 64400,
+            "sha256": "03ee72fa4d0931bd6fa8c27ac6ef68a0df27dfb205adf2e1d0b20b5207430a13",
+            "first_offset": 400,
+            "last_offset": 499
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=trip.lifecycle.v1/partition=0/batch-00000000000000000500-00000000000000000599.jsonl",
+            "record_count": 100,
+            "size_bytes": 64404,
+            "sha256": "0ab125f02f930ed698ab0931ed835561224aaa19d134e276710b8b0a7ca813c8",
+            "first_offset": 500,
+            "last_offset": 599
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=trip.lifecycle.v1/partition=0/batch-00000000000000000600-00000000000000000699.jsonl",
+            "record_count": 100,
+            "size_bytes": 64425,
+            "sha256": "f93ee04e0c0e6ee55bdedb604147cec68265479fe69370f4f01eb9e89265b67c",
+            "first_offset": 600,
+            "last_offset": 699
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=trip.lifecycle.v1/partition=0/batch-00000000000000000700-00000000000000000799.jsonl",
+            "record_count": 100,
+            "size_bytes": 64396,
+            "sha256": "7ec31a2eee7ee89e46e1f5bca97f0c213e786ffdcc9d364042adc6098237ddb9",
+            "first_offset": 700,
+            "last_offset": 799
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=trip.lifecycle.v1/partition=0/batch-00000000000000000800-00000000000000000899.jsonl",
+            "record_count": 100,
+            "size_bytes": 64387,
+            "sha256": "99e09d76008e76c6a2b8cd4fe1d66e354724007a354fddf40843ff72873a899a",
+            "first_offset": 800,
+            "last_offset": 899
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=trip.lifecycle.v1/partition=0/batch-00000000000000000900-00000000000000000999.jsonl",
+            "record_count": 100,
+            "size_bytes": 64401,
+            "sha256": "cd6008d07368be4ab89ae967ff65a42d13a37b8a9d22841450fc8195edbd22d6",
+            "first_offset": 900,
+            "last_offset": 999
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=trip.lifecycle.v1/partition=0/batch-00000000000000001000-00000000000000001098.jsonl",
+            "record_count": 99,
+            "size_bytes": 63857,
+            "sha256": "8e222175c72867c57d342ab20b7548989c11b28d832ac3b4e0171061d7287379",
+            "first_offset": 1000,
+            "last_offset": 1098
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=trip.lifecycle.v1/partition=1/batch-00000000000000000000-00000000000000000099.jsonl",
+            "record_count": 100,
+            "size_bytes": 64285,
+            "sha256": "756301c8adf93c48b64407cd03e64a87b3bd99b18e3fbbd3e13ba7b0968dac7d",
+            "first_offset": 0,
+            "last_offset": 99
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=trip.lifecycle.v1/partition=1/batch-00000000000000000100-00000000000000000199.jsonl",
+            "record_count": 100,
+            "size_bytes": 64392,
+            "sha256": "1ea5d181b32c1b64069efd264951b85ce270709db212bc9098ce1dc4ec613bca",
+            "first_offset": 100,
+            "last_offset": 199
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=trip.lifecycle.v1/partition=1/batch-00000000000000000200-00000000000000000299.jsonl",
+            "record_count": 100,
+            "size_bytes": 64410,
+            "sha256": "34ead3f0429e0c28b01b954b6802bfa4b1876a5353893caace3f8dcb3ff710e4",
+            "first_offset": 200,
+            "last_offset": 299
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=trip.lifecycle.v1/partition=1/batch-00000000000000000300-00000000000000000399.jsonl",
+            "record_count": 100,
+            "size_bytes": 64380,
+            "sha256": "882d7c399e80fb0c79d2b4328c0becfa06244bb13a7be2d0208151f896acb4b2",
+            "first_offset": 300,
+            "last_offset": 399
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=trip.lifecycle.v1/partition=1/batch-00000000000000000400-00000000000000000499.jsonl",
+            "record_count": 100,
+            "size_bytes": 64379,
+            "sha256": "f0b28007253c899b2c359bffe51732754cb7e81deb54061d361dfb8064bb107e",
+            "first_offset": 400,
+            "last_offset": 499
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=trip.lifecycle.v1/partition=1/batch-00000000000000000500-00000000000000000599.jsonl",
+            "record_count": 100,
+            "size_bytes": 64416,
+            "sha256": "51ac575d737950a456b396b38728dd882a614da53f494dbc9bc1896f717fd7e2",
+            "first_offset": 500,
+            "last_offset": 599
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=trip.lifecycle.v1/partition=1/batch-00000000000000000600-00000000000000000699.jsonl",
+            "record_count": 100,
+            "size_bytes": 64397,
+            "sha256": "c65c0a201cd367237947ca4f13a5448a56070fa570cfd8c34ff7527c10199683",
+            "first_offset": 600,
+            "last_offset": 699
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=trip.lifecycle.v1/partition=1/batch-00000000000000000700-00000000000000000799.jsonl",
+            "record_count": 100,
+            "size_bytes": 64407,
+            "sha256": "589909627e225b951d902e6bb4ee53de8e1f2df0de2e0d616fbd60fef217f342",
+            "first_offset": 700,
+            "last_offset": 799
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=trip.lifecycle.v1/partition=1/batch-00000000000000000800-00000000000000000899.jsonl",
+            "record_count": 100,
+            "size_bytes": 64394,
+            "sha256": "b13b7f5931095b28034c08260a63851c9a52fab8af97eff59452864540216e75",
+            "first_offset": 800,
+            "last_offset": 899
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=trip.lifecycle.v1/partition=1/batch-00000000000000000900-00000000000000000999.jsonl",
+            "record_count": 100,
+            "size_bytes": 64380,
+            "sha256": "61faa03881961ddbbf9bb9708a3e24c598055eb91f2c08fd262923080c18d82e",
+            "first_offset": 900,
+            "last_offset": 999
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=trip.lifecycle.v1/partition=1/batch-00000000000000001000-00000000000000001099.jsonl",
+            "record_count": 100,
+            "size_bytes": 64493,
+            "sha256": "1eb09fd1864096552150c5222876dfbf416374fd31e2b63f15e68f7da67162b3",
+            "first_offset": 1000,
+            "last_offset": 1099
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=trip.lifecycle.v1/partition=1/batch-00000000000000001100-00000000000000001126.jsonl",
+            "record_count": 27,
+            "size_bytes": 17416,
+            "sha256": "f3825d38b7fa91f23cd82e552582ea7d449bb3a06d5bb638e662ad6b60070bf5",
+            "first_offset": 1100,
+            "last_offset": 1126
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=trip.lifecycle.v1/partition=2/batch-00000000000000000000-00000000000000000099.jsonl",
+            "record_count": 100,
+            "size_bytes": 64303,
+            "sha256": "73a8be2723613d679676ce1810a49a5fbb63663389714bcb84d329d270190f7d",
+            "first_offset": 0,
+            "last_offset": 99
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=trip.lifecycle.v1/partition=2/batch-00000000000000000100-00000000000000000199.jsonl",
+            "record_count": 100,
+            "size_bytes": 64404,
+            "sha256": "e30c73616d9511b814c6cf970608dfacbbe4ae916f88589ee41db74db0ddab52",
+            "first_offset": 100,
+            "last_offset": 199
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=trip.lifecycle.v1/partition=2/batch-00000000000000000200-00000000000000000299.jsonl",
+            "record_count": 100,
+            "size_bytes": 64395,
+            "sha256": "01e2f114add7f416da1e3a2f6a0158b044adfa94cb4e99cea03d8489d3d033b4",
+            "first_offset": 200,
+            "last_offset": 299
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=trip.lifecycle.v1/partition=2/batch-00000000000000000300-00000000000000000399.jsonl",
+            "record_count": 100,
+            "size_bytes": 64401,
+            "sha256": "48efd45ab7448822a4bc2c5b1bbad23dd5eb36d5e804317380f3915b65d598e6",
+            "first_offset": 300,
+            "last_offset": 399
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=trip.lifecycle.v1/partition=2/batch-00000000000000000400-00000000000000000499.jsonl",
+            "record_count": 100,
+            "size_bytes": 64396,
+            "sha256": "2ed42ddc8197465814f27638f08f489da4ba7784f31532e7f7d2fddf800a02dd",
+            "first_offset": 400,
+            "last_offset": 499
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=trip.lifecycle.v1/partition=2/batch-00000000000000000500-00000000000000000599.jsonl",
+            "record_count": 100,
+            "size_bytes": 64398,
+            "sha256": "d45788be9274d32b33832f6a1975e59ebf91d7d2b5ea68b7763ffb9d222a5df4",
+            "first_offset": 500,
+            "last_offset": 599
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=trip.lifecycle.v1/partition=2/batch-00000000000000000600-00000000000000000699.jsonl",
+            "record_count": 100,
+            "size_bytes": 64396,
+            "sha256": "c55b491a95d1cd84b2eae7d2d379a34087720f461494b5a7ae4698edaabf1952",
+            "first_offset": 600,
+            "last_offset": 699
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=trip.lifecycle.v1/partition=2/batch-00000000000000000700-00000000000000000799.jsonl",
+            "record_count": 100,
+            "size_bytes": 64395,
+            "sha256": "18b2fc84e1778aa120b5cd780d4519e7bc6f8ad8adca591532a936ba62ab7aff",
+            "first_offset": 700,
+            "last_offset": 799
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=trip.lifecycle.v1/partition=2/batch-00000000000000000800-00000000000000000899.jsonl",
+            "record_count": 100,
+            "size_bytes": 64404,
+            "sha256": "97611c4c03b4259269d2b13defe3e2a0739d749c54dbef10918b8e784e12f69d",
+            "first_offset": 800,
+            "last_offset": 899
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=trip.lifecycle.v1/partition=2/batch-00000000000000000900-00000000000000000999.jsonl",
+            "record_count": 100,
+            "size_bytes": 64391,
+            "sha256": "db3af9a67540fe5609fa70def83b03d773381dc2b9b245bc61f368bd0eec3d11",
+            "first_offset": 900,
+            "last_offset": 999
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=trip.lifecycle.v1/partition=2/batch-00000000000000001000-00000000000000001099.jsonl",
+            "record_count": 100,
+            "size_bytes": 64504,
+            "sha256": "4cce70ca0f5d92bdb37437691ff5348e4f2c0f3737158d5d3d31ae0e9f79059a",
+            "first_offset": 1000,
+            "last_offset": 1099
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=trip.lifecycle.v1/partition=2/batch-00000000000000001100-00000000000000001106.jsonl",
+            "record_count": 7,
+            "size_bytes": 4517,
+            "sha256": "84afa88cb6ac9abcfbe146ac8afeb561d586acb8da83004c2cf746d55bd46490",
+            "first_offset": 1100,
+            "last_offset": 1106
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=vehicle.telemetry.v1/partition=0/batch-00000000000000000000-00000000000000000099.jsonl",
+            "record_count": 100,
+            "size_bytes": 68188,
+            "sha256": "21b702619a7601f80ced5bc863263c22ff54909453974d7e95444525aaae407b",
+            "first_offset": 0,
+            "last_offset": 99
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=vehicle.telemetry.v1/partition=0/batch-00000000000000000100-00000000000000000199.jsonl",
+            "record_count": 100,
+            "size_bytes": 68360,
+            "sha256": "b58909f2a330bd51e4ee1560028d0efa072c3a5f4cf6bf95ea9b341b699da294",
+            "first_offset": 100,
+            "last_offset": 199
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=vehicle.telemetry.v1/partition=0/batch-00000000000000000200-00000000000000000299.jsonl",
+            "record_count": 100,
+            "size_bytes": 68442,
+            "sha256": "de0178349837afbd26b6378fdb204c34fee230ee00c2f7a215b4dac23d467cba",
+            "first_offset": 200,
+            "last_offset": 299
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=vehicle.telemetry.v1/partition=0/batch-00000000000000000300-00000000000000000399.jsonl",
+            "record_count": 100,
+            "size_bytes": 68364,
+            "sha256": "b4206ea246b6cc50f95f875e9bcbd1a8e4622e07a02b421fe4f370a5ed1bca41",
+            "first_offset": 300,
+            "last_offset": 399
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=vehicle.telemetry.v1/partition=0/batch-00000000000000000400-00000000000000000499.jsonl",
+            "record_count": 100,
+            "size_bytes": 68249,
+            "sha256": "b6157b0a6716037e75708e93af179d3c90a1b8e9dae8b2ee4ec31dc483380871",
+            "first_offset": 400,
+            "last_offset": 499
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=vehicle.telemetry.v1/partition=0/batch-00000000000000000500-00000000000000000599.jsonl",
+            "record_count": 100,
+            "size_bytes": 68409,
+            "sha256": "a3e4fba261de5d70bdbbe2ea49a45270f5a6c875124e05dd75fbe625bc29176a",
+            "first_offset": 500,
+            "last_offset": 599
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=vehicle.telemetry.v1/partition=0/batch-00000000000000000600-00000000000000000699.jsonl",
+            "record_count": 100,
+            "size_bytes": 68351,
+            "sha256": "10c8d34ab7575f40f445a2ed48e96db4597c0700a28dfd0e8544cb98c6826b41",
+            "first_offset": 600,
+            "last_offset": 699
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=vehicle.telemetry.v1/partition=0/batch-00000000000000000700-00000000000000000799.jsonl",
+            "record_count": 100,
+            "size_bytes": 68344,
+            "sha256": "6e77a2178a6eace8ef75fd686236617fd68ce01130f993f39a87e0dd9d250981",
+            "first_offset": 700,
+            "last_offset": 799
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=vehicle.telemetry.v1/partition=0/batch-00000000000000000800-00000000000000000899.jsonl",
+            "record_count": 100,
+            "size_bytes": 68361,
+            "sha256": "91bfe1e18e36c556313d5baf605d47cae1dbd9698f1d8dd6976a0405ef0e9b7b",
+            "first_offset": 800,
+            "last_offset": 899
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=vehicle.telemetry.v1/partition=0/batch-00000000000000000900-00000000000000000999.jsonl",
+            "record_count": 100,
+            "size_bytes": 68354,
+            "sha256": "9efd5c1365a717494dd0a921c2f4c9bbef3406ad3620ea8c997a1dbc1790946c",
+            "first_offset": 900,
+            "last_offset": 999
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=vehicle.telemetry.v1/partition=0/batch-00000000000000001000-00000000000000001099.jsonl",
+            "record_count": 100,
+            "size_bytes": 68564,
+            "sha256": "70eefe775360f59b262c1ec56ac2f7dbef2a6cd421c62b0b51e8e09b474c249d",
+            "first_offset": 1000,
+            "last_offset": 1099
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=vehicle.telemetry.v1/partition=0/batch-00000000000000001100-00000000000000001126.jsonl",
+            "record_count": 27,
+            "size_bytes": 18484,
+            "sha256": "9e0355a6bbb7508e4fe417dac73a3ab526c5672bec7509014f81ae30c89a4fc8",
+            "first_offset": 1100,
+            "last_offset": 1126
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=vehicle.telemetry.v1/partition=1/batch-00000000000000000000-00000000000000000099.jsonl",
+            "record_count": 100,
+            "size_bytes": 68193,
+            "sha256": "5782ffe3f3d8a189837852deaa3b8037e9427aa03a91ee407acd72ddf4d5e2ac",
+            "first_offset": 0,
+            "last_offset": 99
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=vehicle.telemetry.v1/partition=1/batch-00000000000000000100-00000000000000000199.jsonl",
+            "record_count": 100,
+            "size_bytes": 68336,
+            "sha256": "20b7392be05f67fcbbeb041622a44da334112b744e14554ad2b9b25afa032c3d",
+            "first_offset": 100,
+            "last_offset": 199
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=vehicle.telemetry.v1/partition=1/batch-00000000000000000200-00000000000000000299.jsonl",
+            "record_count": 100,
+            "size_bytes": 68490,
+            "sha256": "0b604bf757418e14146740816c18383dca9b3766c9a1290518121f57ba57667d",
+            "first_offset": 200,
+            "last_offset": 299
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=vehicle.telemetry.v1/partition=1/batch-00000000000000000300-00000000000000000399.jsonl",
+            "record_count": 100,
+            "size_bytes": 68347,
+            "sha256": "03e6e226b0506fc8bfe9774c5792346d7d38adf8677a278fc7f70663fc5a216c",
+            "first_offset": 300,
+            "last_offset": 399
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=vehicle.telemetry.v1/partition=1/batch-00000000000000000400-00000000000000000499.jsonl",
+            "record_count": 100,
+            "size_bytes": 68164,
+            "sha256": "1df82f0214dc6a49ee36c842ca9e165a17f6b76c6746cee96343ad7553c6be89",
+            "first_offset": 400,
+            "last_offset": 499
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=vehicle.telemetry.v1/partition=1/batch-00000000000000000500-00000000000000000599.jsonl",
+            "record_count": 100,
+            "size_bytes": 68327,
+            "sha256": "ddd6f7dd29a48d4c694ac702765db625c5809fe9634af1b16ceb68043787b8be",
+            "first_offset": 500,
+            "last_offset": 599
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=vehicle.telemetry.v1/partition=1/batch-00000000000000000600-00000000000000000699.jsonl",
+            "record_count": 100,
+            "size_bytes": 68343,
+            "sha256": "2689b5732df89881bd3609ce59300171af5e5ae97edd36e4fb061330497a4c47",
+            "first_offset": 600,
+            "last_offset": 699
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=vehicle.telemetry.v1/partition=1/batch-00000000000000000700-00000000000000000799.jsonl",
+            "record_count": 100,
+            "size_bytes": 68362,
+            "sha256": "ea03b2c8d5643404b5ae08f1579942053e00b73d2628e9d5f00087c88b2478ed",
+            "first_offset": 700,
+            "last_offset": 799
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=vehicle.telemetry.v1/partition=1/batch-00000000000000000800-00000000000000000899.jsonl",
+            "record_count": 100,
+            "size_bytes": 68399,
+            "sha256": "f8998f847e3c6b42637fab7ff734cf8def614eabfde6998908a6a93d3dd684d9",
+            "first_offset": 800,
+            "last_offset": 899
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=vehicle.telemetry.v1/partition=1/batch-00000000000000000900-00000000000000000999.jsonl",
+            "record_count": 100,
+            "size_bytes": 68440,
+            "sha256": "ce0d0962d7700a955e6b81f2e4258a859984cd4b0666a79b9b0a11f756252cd2",
+            "first_offset": 900,
+            "last_offset": 999
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=vehicle.telemetry.v1/partition=1/batch-00000000000000001000-00000000000000001097.jsonl",
+            "record_count": 98,
+            "size_bytes": 66964,
+            "sha256": "29efa8ca1595e9b7e2a8494a5112b593e03d6868557020a21a7e91c0a48814b4",
+            "first_offset": 1000,
+            "last_offset": 1097
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=vehicle.telemetry.v1/partition=2/batch-00000000000000000000-00000000000000000099.jsonl",
+            "record_count": 100,
+            "size_bytes": 68314,
+            "sha256": "f90e5b2274db67b5438213d43bebaecb9a11b914fbeb02b3466d38dcea48a717",
+            "first_offset": 0,
+            "last_offset": 99
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=vehicle.telemetry.v1/partition=2/batch-00000000000000000100-00000000000000000199.jsonl",
+            "record_count": 100,
+            "size_bytes": 68400,
+            "sha256": "109b216dd13b3d002ac23702ab2a9ac33ff5d2679a89d3cecd9ec127cb7acd93",
+            "first_offset": 100,
+            "last_offset": 199
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=vehicle.telemetry.v1/partition=2/batch-00000000000000000200-00000000000000000299.jsonl",
+            "record_count": 100,
+            "size_bytes": 68318,
+            "sha256": "adb882129eef4b31058803d58e36ac51a40c34bd5fda7f2382f845e2c93550ce",
+            "first_offset": 200,
+            "last_offset": 299
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=vehicle.telemetry.v1/partition=2/batch-00000000000000000300-00000000000000000399.jsonl",
+            "record_count": 100,
+            "size_bytes": 68443,
+            "sha256": "9e30934ecd05db02fbc2b0f08aeac3898dc41113858d7e68f1757abb0ab74703",
+            "first_offset": 300,
+            "last_offset": 399
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=vehicle.telemetry.v1/partition=2/batch-00000000000000000400-00000000000000000499.jsonl",
+            "record_count": 100,
+            "size_bytes": 68319,
+            "sha256": "8192a48d26836cf252f0a01da1e6320ae34edfc39e75a0423f6b2133e77d5eec",
+            "first_offset": 400,
+            "last_offset": 499
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=vehicle.telemetry.v1/partition=2/batch-00000000000000000500-00000000000000000599.jsonl",
+            "record_count": 100,
+            "size_bytes": 68418,
+            "sha256": "68eca1fe567a755304f1f13fcd5feb74a9cedeb059230700d169a4d7abf58c71",
+            "first_offset": 500,
+            "last_offset": 599
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=vehicle.telemetry.v1/partition=2/batch-00000000000000000600-00000000000000000699.jsonl",
+            "record_count": 100,
+            "size_bytes": 68436,
+            "sha256": "0bd48d6973a0bb73f8406b670d12e8930dd69b970a3cff4ccb3b1bb293908eba",
+            "first_offset": 600,
+            "last_offset": 699
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=vehicle.telemetry.v1/partition=2/batch-00000000000000000700-00000000000000000799.jsonl",
+            "record_count": 100,
+            "size_bytes": 68271,
+            "sha256": "a20f254652c6a963d4f35d2abde1454270ad096ceae83c546fc73505818741fb",
+            "first_offset": 700,
+            "last_offset": 799
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=vehicle.telemetry.v1/partition=2/batch-00000000000000000800-00000000000000000899.jsonl",
+            "record_count": 100,
+            "size_bytes": 68417,
+            "sha256": "284cde727892aca640435b32b4c4e4fed0567738ceba98320801f335e042a5c6",
+            "first_offset": 800,
+            "last_offset": 899
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=vehicle.telemetry.v1/partition=2/batch-00000000000000000900-00000000000000000999.jsonl",
+            "record_count": 100,
+            "size_bytes": 68387,
+            "sha256": "828b3bb4bcd08cac1886654958e187f8a85f3fdcaadbfcf9f67e689ca784d5a1",
+            "first_offset": 900,
+            "last_offset": 999
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=vehicle.telemetry.v1/partition=2/batch-00000000000000001000-00000000000000001099.jsonl",
+            "record_count": 100,
+            "size_bytes": 68589,
+            "sha256": "2190a0b0b2643beb1b242046d8fe290de3e6f695181b0b7de17bba34b1e453d0",
+            "first_offset": 1000,
+            "last_offset": 1099
+        },
+        {
+            "object_key": "events/kafka-recovery-v3/topic=vehicle.telemetry.v1/partition=2/batch-00000000000000001100-00000000000000001108.jsonl",
+            "record_count": 9,
+            "size_bytes": 6134,
+            "sha256": "f624f225fbeac0c511b0c3777835e80384ce7143e07d40dc428833ce0d22d7ac",
+            "first_offset": 1100,
+            "last_offset": 1108
+        }
+    ],
+    "partitions": [
+        {
+            "topic": "fare.payment.v1",
+            "partition": 0,
+            "expected_records": 1099,
+            "actual_records": 1099,
+            "first_offset": 0,
+            "last_offset": 1098,
+            "missing_offsets": [],
+            "unexpected_offsets": [],
+            "contiguous": true
+        },
+        {
+            "topic": "fare.payment.v1",
+            "partition": 1,
+            "expected_records": 1127,
+            "actual_records": 1127,
+            "first_offset": 0,
+            "last_offset": 1126,
+            "missing_offsets": [],
+            "unexpected_offsets": [],
+            "contiguous": true
+        },
+        {
+            "topic": "fare.payment.v1",
+            "partition": 2,
+            "expected_records": 1107,
+            "actual_records": 1107,
+            "first_offset": 0,
+            "last_offset": 1106,
+            "missing_offsets": [],
+            "unexpected_offsets": [],
+            "contiguous": true
+        },
+        {
+            "topic": "trip.lifecycle.v1",
+            "partition": 0,
+            "expected_records": 1099,
+            "actual_records": 1099,
+            "first_offset": 0,
+            "last_offset": 1098,
+            "missing_offsets": [],
+            "unexpected_offsets": [],
+            "contiguous": true
+        },
+        {
+            "topic": "trip.lifecycle.v1",
+            "partition": 1,
+            "expected_records": 1127,
+            "actual_records": 1127,
+            "first_offset": 0,
+            "last_offset": 1126,
+            "missing_offsets": [],
+            "unexpected_offsets": [],
+            "contiguous": true
+        },
+        {
+            "topic": "trip.lifecycle.v1",
+            "partition": 2,
+            "expected_records": 1107,
+            "actual_records": 1107,
+            "first_offset": 0,
+            "last_offset": 1106,
+            "missing_offsets": [],
+            "unexpected_offsets": [],
+            "contiguous": true
+        },
+        {
+            "topic": "vehicle.telemetry.v1",
+            "partition": 0,
+            "expected_records": 1127,
+            "actual_records": 1127,
+            "first_offset": 0,
+            "last_offset": 1126,
+            "missing_offsets": [],
+            "unexpected_offsets": [],
+            "contiguous": true
+        },
+        {
+            "topic": "vehicle.telemetry.v1",
+            "partition": 1,
+            "expected_records": 1098,
+            "actual_records": 1098,
+            "first_offset": 0,
+            "last_offset": 1097,
+            "missing_offsets": [],
+            "unexpected_offsets": [],
+            "contiguous": true
+        },
+        {
+            "topic": "vehicle.telemetry.v1",
+            "partition": 2,
+            "expected_records": 1109,
+            "actual_records": 1109,
+            "first_offset": 0,
+            "last_offset": 1108,
+            "missing_offsets": [],
+            "unexpected_offsets": [],
+            "contiguous": true
+        }
+    ]
+}

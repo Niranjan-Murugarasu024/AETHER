@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:aether:schema:vehicle-telemetry:1.0.0",
+  "title": "AETHER Vehicle Telemetry Event",
+  "description": "Version 1 contract for simulated vehicle location and telemetry events.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "event_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "event_type": {
+      "const": "vehicle.telemetry"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "event_timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "produced_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "vehicle_id": {
+      "type": "string",
+      "pattern": "^VEH-[0-9]{6}$"
+    },
+    "latitude": {
+      "type": "number",
+      "minimum": -90,
+      "maximum": 90
+    },
+    "longitude": {
+      "type": "number",
+      "minimum": -180,
+      "maximum": 180
+    },
+    "speed_kmh": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 200
+    },
+    "heading": {
+      "type": "number",
+      "minimum": 0,
+      "exclusiveMaximum": 360
+    },
+    "status": {
+      "type": "string",
+      "enum": ["AVAILABLE", "ON_TRIP", "OFFLINE"]
+    },
+    "zone_id": {
+      "type": ["integer", "null"],
+      "minimum": 1,
+      "maximum": 265
+    },
+    "trip_id": {
+      "type": ["string", "null"],
+      "pattern": "^TRIP-[0-9]{10}$"
+    }
+  },
+  "required": [
+    "event_id",
+    "event_type",
+    "schema_version",
+    "event_timestamp",
+    "produced_at",
+    "vehicle_id",
+    "latitude",
+    "longitude",
+    "speed_kmh",
+    "heading",
+    "status",
+    "zone_id",
+    "trip_id"
+  ]
+}

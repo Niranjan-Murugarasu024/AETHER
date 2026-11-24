@@ -1,0 +1,4 @@
+﻿-r requirements-day1.txt
+confluent-kafka>=2.8,<3
+jsonschema>=4.23,<5
+pytest>=8,<9

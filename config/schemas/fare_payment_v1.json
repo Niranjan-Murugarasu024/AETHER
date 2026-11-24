@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:aether:schema:fare-payment:1.0.0",
+  "title": "AETHER Fare Payment Event",
+  "description": "Version 1 contract for simulated taxi fare and payment events.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "event_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "event_type": {
+      "const": "fare.payment"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "event_timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "produced_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "trip_id": {
+      "type": "string",
+      "pattern": "^TRIP-[0-9]{10}$"
+    },
+    "payment_id": {
+      "type": "string",
+      "pattern": "^PAY-[0-9]{10}$"
+    },
+    "payment_method": {
+      "type": "string",
+      "enum": ["CASH", "CARD", "WALLET"]
+    },
+    "fare_amount": {
+      "type": "number",
+      "minimum": 0
+    },
+    "tip_amount": {
+      "type": "number",
+      "minimum": 0
+    },
+    "total_amount": {
+      "type": "number",
+      "minimum": 0
+    },
+    "currency": {
+      "const": "USD"
+    },
+    "payment_status": {
+      "type": "string",
+      "enum": [
+        "INITIATED",
+        "AUTHORIZED",
+        "CAPTURED",
+        "FAILED",
+        "REFUNDED"
+      ]
+    }
+  },
+  "required": [
+    "event_id",
+    "event_type",
+    "schema_version",
+    "event_timestamp",
+    "produced_at",
+    "trip_id",
+    "payment_id",
+    "payment_method",
+    "fare_amount",
+    "tip_amount",
+    "total_amount",
+    "currency",
+    "payment_status"
+  ]
+}

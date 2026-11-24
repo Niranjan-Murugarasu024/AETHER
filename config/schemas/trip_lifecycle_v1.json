@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:aether:schema:trip-lifecycle:1.0.0",
+  "title": "AETHER Trip Lifecycle Event",
+  "description": "Version 1 contract for simulated taxi trip state transitions.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "event_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "event_type": {
+      "const": "trip.lifecycle"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "event_timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "produced_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "trip_id": {
+      "type": "string",
+      "pattern": "^TRIP-[0-9]{10}$"
+    },
+    "vehicle_id": {
+      "type": ["string", "null"],
+      "pattern": "^VEH-[0-9]{6}$"
+    },
+    "event_status": {
+      "type": "string",
+      "enum": [
+        "REQUESTED",
+        "ACCEPTED",
+        "PICKED_UP",
+        "COMPLETED",
+        "CANCELLED"
+      ]
+    },
+    "pickup_zone_id": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 265
+    },
+    "dropoff_zone_id": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 265
+    }
+  },
+  "required": [
+    "event_id",
+    "event_type",
+    "schema_version",
+    "event_timestamp",
+    "produced_at",
+    "trip_id",
+    "vehicle_id",
+    "event_status",
+    "pickup_zone_id",
+    "dropoff_zone_id"
+  ]
+}

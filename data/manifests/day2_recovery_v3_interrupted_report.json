@@ -1,0 +1,49 @@
+{
+    "project": "AETHER",
+    "stage": "day2_kafka_to_silo_consumer",
+    "run_timestamp_utc": "2026-11-24T06:51:40.894610+00:00",
+    "bootstrap_servers": "localhost:9092",
+    "consumer_group": "aether-day2-recovery-test-v3",
+    "bucket": "aether-bronze",
+    "storage_prefix": "events/kafka-recovery-v3/",
+    "target_messages": 10000,
+    "batch_size_per_partition": 100,
+    "pause_after_batches": 1,
+    "pause_seconds": 300,
+    "records_consumed": 100,
+    "persisted_records": 100,
+    "valid_records": 100,
+    "invalid_records": 0,
+    "committed_partitions": 1,
+    "topic_counts": {
+        "vehicle.telemetry.v1": 100
+    },
+    "topic_valid": {
+        "vehicle.telemetry.v1": 100
+    },
+    "topic_invalid": {
+        "vehicle.telemetry.v1": 0
+    },
+    "objects": [
+        {
+            "object_key": "events/kafka-recovery-v3/topic=vehicle.telemetry.v1/partition=2/batch-00000000000000000000-00000000000000000099.jsonl",
+            "topic": "vehicle.telemetry.v1",
+            "partition": 2,
+            "first_offset": 0,
+            "last_offset": 99,
+            "record_count": 100,
+            "valid_count": 100,
+            "invalid_count": 0,
+            "size_bytes": 68314,
+            "sha256": "f90e5b2274db67b5438213d43bebaecb9a11b914fbeb02b3466d38dcea48a717",
+            "size_verified": true,
+            "content_verified": true
+        }
+    ],
+    "elapsed_seconds": 2.947,
+    "records_per_second": 33.94,
+    "completed_at_utc": "2026-11-24T06:51:43.841184+00:00",
+    "errors": [
+        "Interrupted by user. Unflushed records remain uncommitted."
+    ]
+}

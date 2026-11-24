@@ -1,0 +1,50 @@
+{
+  "test": "day2_quarantine_integration",
+  "run_id": "20261124T072230",
+  "topic": "aether.quarantine.integration.20261124T072230",
+  "consumer_group": "aether-quarantine-integration-20261124T072230",
+  "bronze_prefix": "events/integration-test/20261124T072230/bronze/",
+  "quarantine_prefix": "events/integration-test/20261124T072230/quarantine/",
+  "expected_records": 3,
+  "consumed_records": 3,
+  "bronze_records": 3,
+  "quarantine_records": 1,
+  "valid_records": 2,
+  "invalid_records": 1,
+  "committed_offset": 3,
+  "bronze_objects": [
+    {
+      "object_key": "events/integration-test/20261124T072230/bronze/topic=aether.quarantine.integration.20261124T072230/partition=0/batch-00000000000000000000-00000000000000000002.jsonl",
+      "topic": "aether.quarantine.integration.20261124T072230",
+      "partition": 0,
+      "first_offset": 0,
+      "last_offset": 2,
+      "record_count": 3,
+      "valid_count": 2,
+      "invalid_count": 1,
+      "size_bytes": 2289,
+      "sha256": "6ee2f42d6ecc20b708c02ae2d61aab6a83573e93637995f7e6042aafac7a5cac",
+      "size_verified": true,
+      "content_verified": true
+    }
+  ],
+  "quarantine_objects": [
+    {
+      "object_key": "events/integration-test/20261124T072230/quarantine/topic=aether.quarantine.integration.20261124T072230/partition=0/batch-00000000000000000002-00000000000000000002.jsonl",
+      "topic": "aether.quarantine.integration.20261124T072230",
+      "partition": 0,
+      "first_offset": 2,
+      "last_offset": 2,
+      "record_count": 1,
+      "valid_count": 0,
+      "invalid_count": 1,
+      "size_bytes": 811,
+      "sha256": "ec2231fcf07b82b3d3dd8cda43a9039a72a04f012389226d338d777a72882a0c",
+      "size_verified": true,
+      "content_verified": true,
+      "storage_type": "quarantine"
+    }
+  ],
+  "status": "PASS",
+  "completed_at_utc": "2026-11-24T07:22:32.165900+00:00"
+}

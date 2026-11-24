@@ -1,0 +1,37 @@
+{
+  "project": "AETHER",
+  "stage": "day2_kafka_producer",
+  "run_timestamp_utc": "2026-11-24T06:06:53.473139+00:00",
+  "bootstrap_servers": "localhost:9092",
+  "producer_configuration": {
+    "acks": "all",
+    "enable_idempotence": true,
+    "compression": "zstd",
+    "batch_size_bytes": 32768,
+    "linger_ms": 10
+  },
+  "input": {
+    "directory": "data\\raw\\events\\generated",
+    "expected_total_events": 10000,
+    "generation_seed": 42
+  },
+  "delivery": {
+    "delivered": 10000,
+    "failed": 0,
+    "callbacks_received": 10000,
+    "flush_remaining": 0,
+    "topic_delivered": {
+      "vehicle.telemetry.v1": 3334,
+      "trip.lifecycle.v1": 3333,
+      "fare.payment.v1": 3333
+    }
+  },
+  "performance": {
+    "elapsed_seconds": 2.506,
+    "delivered_events_per_second": 3990.66,
+    "delivery_latency_ms_p50": 146.054,
+    "delivery_latency_ms_p95": 1158.374,
+    "delivery_latency_ms_max": 1214.327
+  },
+  "errors": []
+}

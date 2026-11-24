@@ -1,0 +1,66 @@
+{
+  "baseline": {
+    "duplicate_coordinate_count": 0,
+    "duplicate_event_id_count": 0,
+    "line_count": 10000,
+    "malformed_record_count": 0,
+    "object_count": 27,
+    "topic_counts": {
+      "fare.payment.v1": 3333,
+      "trip.lifecycle.v1": 3333,
+      "vehicle.telemetry.v1": 3334
+    },
+    "unique_coordinates": 10000
+  },
+  "baseline_prefix": "events/kafka/",
+  "bucket": "aether-bronze",
+  "checks": {
+    "baseline_expected_count": true,
+    "baseline_no_duplicate_coordinates": true,
+    "baseline_no_duplicate_event_ids": true,
+    "baseline_no_malformed_records": true,
+    "replay_expected_count": true,
+    "replay_no_duplicate_coordinates": true,
+    "replay_no_duplicate_event_ids": true,
+    "replay_no_malformed_records": true,
+    "same_event_ids": true,
+    "same_kafka_coordinates": true,
+    "same_raw_payloads": true,
+    "same_topic_counts": true
+  },
+  "comparison": {
+    "baseline_only_coordinates": 0,
+    "common_coordinates": 10000,
+    "event_id_mismatches": 0,
+    "raw_payload_mismatches": 0,
+    "replay_only_coordinates": 0
+  },
+  "diagnostics": {
+    "baseline_duplicate_event_id_sample": [],
+    "baseline_malformed_sample": [],
+    "baseline_only_sample": [],
+    "event_id_mismatch_sample": [],
+    "payload_mismatch_sample": [],
+    "replay_duplicate_event_id_sample": [],
+    "replay_malformed_sample": [],
+    "replay_only_sample": []
+  },
+  "expected_records_per_copy": 10000,
+  "passed": true,
+  "project": "AETHER",
+  "replay": {
+    "duplicate_coordinate_count": 0,
+    "duplicate_event_id_count": 0,
+    "line_count": 10000,
+    "malformed_record_count": 0,
+    "object_count": 27,
+    "topic_counts": {
+      "fare.payment.v1": 3333,
+      "trip.lifecycle.v1": 3333,
+      "vehicle.telemetry.v1": 3334
+    },
+    "unique_coordinates": 10000
+  },
+  "replay_prefix": "events/kafka-replay/",
+  "stage": "day2_bronze_replay_comparison"
+}
