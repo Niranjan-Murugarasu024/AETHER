@@ -1,0 +1,52 @@
+@'
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# IDE
+.idea/
+.vscode/
+
+# Raw and processed datasets
+data/raw/**
+!data/raw/.gitkeep
+
+data/reference/**
+!data/reference/.gitkeep
+
+data/processed/**
+!data/processed/.gitkeep
+
+# Generated manifests: retain JSON audit records
+data/manifests/**
+!data/manifests/.gitkeep
+!data/manifests/*.json
+
+# Airflow logs
+airflow/logs/**
+!airflow/logs/.gitkeep
+
+# General logs
+logs/**
+!logs/.gitkeep
+
+# Spark temporary files
+.sparkStaging/
+.checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+*.tmp
+'@ | Set-Content ".gitignore" -Encoding UTF8
