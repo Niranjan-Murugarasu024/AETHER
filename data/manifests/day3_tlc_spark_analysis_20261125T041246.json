@@ -1,0 +1,114 @@
+{
+  "project": "AETHER",
+  "stage": "DAY_3_SOURCE_ANALYSIS",
+  "analysis_status": "PASS",
+  "read_only": true,
+  "source_month": "2024-01",
+  "created_at_utc": "2026-11-25T04:12:46.952966+00:00",
+  "source": {
+    "bucket": "aether-bronze",
+    "parquet_key": "nyc_tlc/yellow_tripdata/year=2024/month=01/yellow_tripdata_2024-01.parquet",
+    "reference_key": "reference/taxi_zone_lookup.csv",
+    "parquet_verification": {
+      "bucket": "aether-bronze",
+      "object_key": "nyc_tlc/yellow_tripdata/year=2024/month=01/yellow_tripdata_2024-01.parquet",
+      "local_size_bytes": 49961641,
+      "expected_sha256": "c4d59da7bbc8abaeeeb1727947ee93d9891a71acb42854bd80db1571b2030510",
+      "actual_sha256": "c4d59da7bbc8abaeeeb1727947ee93d9891a71acb42854bd80db1571b2030510",
+      "verified": true
+    },
+    "reference_verification": {
+      "bucket": "aether-bronze",
+      "object_key": "reference/taxi_zone_lookup.csv",
+      "local_size_bytes": 12331,
+      "expected_sha256": "1a99e105092230f8620f301edcca7f80d3080642ff404d28ed957d3fa222c8ed",
+      "actual_sha256": "1a99e105092230f8620f301edcca7f80d3080642ff404d28ed957d3fa222c8ed",
+      "verified": true
+    }
+  },
+  "spark": {
+    "version": "4.3.0",
+    "master": "local[2]",
+    "shuffle_partitions": 8
+  },
+  "dataset": {
+    "total_rows": 2964624,
+    "total_columns": 19,
+    "column_names": [
+      "VendorID",
+      "tpep_pickup_datetime",
+      "tpep_dropoff_datetime",
+      "passenger_count",
+      "trip_distance",
+      "RatecodeID",
+      "store_and_fwd_flag",
+      "PULocationID",
+      "DOLocationID",
+      "payment_type",
+      "fare_amount",
+      "extra",
+      "mta_tax",
+      "tip_amount",
+      "tolls_amount",
+      "improvement_surcharge",
+      "total_amount",
+      "congestion_surcharge",
+      "Airport_fee"
+    ],
+    "null_counts": {
+      "VendorID": 0,
+      "tpep_pickup_datetime": 0,
+      "tpep_dropoff_datetime": 0,
+      "passenger_count": 140162,
+      "trip_distance": 0,
+      "RatecodeID": 140162,
+      "store_and_fwd_flag": 140162,
+      "PULocationID": 0,
+      "DOLocationID": 0,
+      "payment_type": 0,
+      "fare_amount": 0,
+      "extra": 0,
+      "mta_tax": 0,
+      "tip_amount": 0,
+      "tolls_amount": 0,
+      "improvement_surcharge": 0,
+      "total_amount": 0,
+      "congestion_surcharge": 140162,
+      "Airport_fee": 140162
+    }
+  },
+  "reference_data": {
+    "zone_rows": 265,
+    "distinct_location_ids": 265
+  },
+  "quality_metrics": {
+    "missing_required_fields": 140162,
+    "pickup_timestamp_not_before_dropoff": 870,
+    "invalid_pickup_zone_ids": 0,
+    "invalid_dropoff_zone_ids": 0,
+    "zero_distance": 60371,
+    "negative_distance": 0,
+    "negative_fare": 37448,
+    "negative_total_amount": 35504
+  },
+  "warning_metrics": {
+    "zero_distance": 60371,
+    "negative_fare": 37448,
+    "negative_total_amount": 35504
+  },
+  "duplicate_analysis": {
+    "distinct_full_rows": 2964624,
+    "exact_duplicate_rows": 0,
+    "candidate_business_key": [
+      "VendorID",
+      "tpep_pickup_datetime",
+      "tpep_dropoff_datetime",
+      "PULocationID",
+      "DOLocationID"
+    ],
+    "candidate_collision_groups": 31109,
+    "candidate_extra_rows": 31109,
+    "deduplication_applied": false
+  },
+  "outputs_written": false
+}

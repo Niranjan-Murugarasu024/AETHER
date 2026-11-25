@@ -1,0 +1,123 @@
+{
+  "project": "AETHER",
+  "stage": "DAY_3_LOCAL_SILVER_TRANSFORMATION",
+  "status": "PASS",
+  "run_id": "20261125T061525_084571",
+  "created_at_utc": "2026-11-25T06:15:25.084600+00:00",
+  "source_month": "2024-01",
+  "source": {
+    "bucket": "aether-bronze",
+    "parquet_key": "nyc_tlc/yellow_tripdata/year=2024/month=01/yellow_tripdata_2024-01.parquet",
+    "reference_key": "reference/taxi_zone_lookup.csv",
+    "parquet_verification": {
+      "bucket": "aether-bronze",
+      "object_key": "nyc_tlc/yellow_tripdata/year=2024/month=01/yellow_tripdata_2024-01.parquet",
+      "size_bytes": 49961641,
+      "sha256": "c4d59da7bbc8abaeeeb1727947ee93d9891a71acb42854bd80db1571b2030510",
+      "verified": true
+    },
+    "reference_verification": {
+      "bucket": "aether-bronze",
+      "object_key": "reference/taxi_zone_lookup.csv",
+      "size_bytes": 12331,
+      "sha256": "1a99e105092230f8620f301edcca7f80d3080642ff404d28ed957d3fa222c8ed",
+      "verified": true
+    }
+  },
+  "spark": {
+    "version": "4.3.0",
+    "master": "local[2]",
+    "shuffle_partitions": 8,
+    "session_timezone": "UTC"
+  },
+  "quality_policy": {
+    "quarantine_conditions": [
+      "missing_vendor_id",
+      "missing_pickup_timestamp",
+      "missing_dropoff_timestamp",
+      "missing_trip_distance",
+      "missing_pickup_location_id",
+      "missing_dropoff_location_id",
+      "missing_fare_amount",
+      "pickup_after_dropoff",
+      "pickup_outside_source_month",
+      "negative_trip_distance",
+      "invalid_pickup_zone_id",
+      "invalid_dropoff_zone_id"
+    ],
+    "warning_conditions": [
+      "null_passenger_count",
+      "zero_passenger_count",
+      "unknown_ratecode_id_99",
+      "null_ratecode_id",
+      "null_store_and_fwd_flag",
+      "null_congestion_surcharge",
+      "null_airport_fee",
+      "zero_distance",
+      "negative_fare",
+      "negative_total_amount",
+      "zero_duration",
+      "duration_over_12_hours",
+      "duration_over_24_hours",
+      "distance_over_100_miles",
+      "distance_over_1000_miles"
+    ],
+    "exact_deduplication_applied": false,
+    "candidate_business_key_deduplication_applied": false,
+    "optional_nulls_are_rejections": false
+  },
+  "reference_data": {
+    "zone_rows": 265,
+    "distinct_location_ids": 265
+  },
+  "row_counts": {
+    "input": 2964624,
+    "silver": 2964550,
+    "quarantine": 74,
+    "reconciled": true,
+    "readback_silver": 2964550,
+    "readback_quarantine": 74,
+    "readback_reconciled": true,
+    "silver_parquet_files": 64,
+    "quarantine_parquet_files": 54
+  },
+  "quality_metrics": {
+    "missing_vendor_id": 0,
+    "missing_pickup_timestamp": 0,
+    "missing_dropoff_timestamp": 0,
+    "missing_trip_distance": 0,
+    "missing_pickup_location_id": 0,
+    "missing_dropoff_location_id": 0,
+    "missing_fare_amount": 0,
+    "pickup_after_dropoff": 56,
+    "pickup_outside_source_month": 18,
+    "negative_trip_distance": 0,
+    "invalid_pickup_zone_id": 0,
+    "invalid_dropoff_zone_id": 0
+  },
+  "warning_metrics": {
+    "null_passenger_count": 140162,
+    "zero_passenger_count": 31465,
+    "unknown_ratecode_id_99": 28663,
+    "null_ratecode_id": 140162,
+    "null_store_and_fwd_flag": 140162,
+    "null_congestion_surcharge": 140162,
+    "null_airport_fee": 140162,
+    "zero_distance": 60371,
+    "negative_fare": 37448,
+    "negative_total_amount": 35504,
+    "zero_duration": 814,
+    "duration_over_12_hours": 1603,
+    "duration_over_24_hours": 16,
+    "distance_over_100_miles": 59,
+    "distance_over_1000_miles": 23
+  },
+  "outputs": {
+    "silver_local_path": "data\\processed\\day3_runs\\run_id=20261125T061525_084571\\silver\\tlc_yellow_trips",
+    "quarantine_local_path": "data\\processed\\day3_runs\\run_id=20261125T061525_084571\\quarantine\\tlc_yellow_trips",
+    "format": "parquet",
+    "readback_verified": true,
+    "published_to_silo": false
+  },
+  "bronze_modified": false
+}
