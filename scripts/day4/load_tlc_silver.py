@@ -157,7 +157,8 @@ def load_and_validate_manifest(path: Path) -> dict[str, Any]:
     if not relative_path:
         raise LoaderError("Silver local path is missing.")
 
-    silver_path = (ROOT / relative_path).resolve()
+    normalized_relative_path = str(relative_path).replace("\\", "/")
+    silver_path = (ROOT / normalized_relative_path).resolve()
 
     if not silver_path.is_relative_to(ROOT):
         raise LoaderError("Silver path resolves outside the AETHER repository.")
@@ -258,9 +259,14 @@ def get_connection():
             "Missing required environment variables: " + ", ".join(missing)
         )
 
+    postgres_host = os.getenv("AETHER_POSTGRES_HOST", "localhost")
+    postgres_port = os.getenv("AETHER_POSTGRES_PORT") or os.environ[
+        "POSTGRES_HOST_PORT"
+    ]
+
     return psycopg.connect(
-        host="localhost",
-        port=int(os.environ["POSTGRES_HOST_PORT"]),
+        host=postgres_host,
+        port=int(postgres_port),
         dbname=os.environ["POSTGRES_APP_DB"],
         user=os.environ["POSTGRES_USER"],
         password=os.environ["POSTGRES_PASSWORD"],

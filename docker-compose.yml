@@ -73,6 +73,35 @@ services:
       retries: 10
     mem_limit: 512m
 
+  spark-worker:
+    image: aether-spark-worker:day5
+    build:
+      context: ./infrastructure/spark-worker
+      dockerfile: Dockerfile
+    container_name: aether-spark-worker
+    profiles:
+      - execution
+    restart: "no"
+    env_file:
+      - .env
+    environment:
+      S3_ENDPOINT_URL: http://minio:9000
+      AETHER_POSTGRES_HOST: postgres
+      AETHER_POSTGRES_PORT: "5432"
+      AETHER_DAY3_TEMP_DIR: /tmp/aether-day3
+    working_dir: /workspace
+    volumes:
+      - .:/workspace
+    depends_on:
+      postgres:
+        condition: service_healthy
+      minio:
+        condition: service_healthy
+    command:
+      - python
+      - /workspace/infrastructure/spark-worker/worker_api.py
+
+
   airflow:
     image: apache/airflow:2.10.5-python3.11
     container_name: aether-airflow
